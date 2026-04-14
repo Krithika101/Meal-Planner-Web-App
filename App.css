@@ -1,0 +1,141 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: radial-gradient(circle at top, #1e3c72, #0f2027);
+  color: #fff;
+}
+
+/* Container */
+.container {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+/* Title */
+h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+  background: linear-gradient(45deg, #ff7e5f, #feb47b);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Subtitle */
+p.subtitle {
+  color: #ccc;
+  margin-bottom: 20px;
+}
+
+/* Input */
+input {
+  padding: 14px;
+  width: 320px;
+  border-radius: 30px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+  margin-right: 10px;
+}
+
+/* Button */
+button {
+  padding: 14px 22px;
+  border: none;
+  border-radius: 30px;
+  background: linear-gradient(45deg, #ff512f, #dd2476);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.1);
+}
+
+/* Category Badge */
+.category {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* Cards container */
+.results {
+  margin-top: 30px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+/* Card */
+.card {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(20px);
+  border-radius: 20px;
+  padding: 20px;
+  transition: 0.3s ease;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Hover effect */
+.card:hover {
+  transform: translateY(-12px) scale(1.05);
+}
+
+/* Glow effect */
+.card::before {
+  content: "";
+  position: absolute;
+  width: 120px;
+  height: 120px;
+  background: radial-gradient(circle, #ff7e5f, transparent);
+  top: -40px;
+  right: -40px;
+  opacity: 0.4;
+}
+
+/* Recipe Name */
+.card h3 {
+  margin-bottom: 10px;
+}
+
+/* Text */
+.card p {
+  font-size: 14px;
+  color: #ddd;
+}
+
+/* YouTube Button */
+.card a {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 8px 14px;
+  border-radius: 20px;
+  background: #ff0000;
+  color: white;
+  text-decoration: none;
+  font-size: 12px;
+}
+
+.card a:hover {
+  background: #cc0000;
+}
+
+/* Best match badge */
+.best {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: gold;
+  color: black;
+  padding: 5px 10px;
+  border-radius: 15px;
+  font-size: 12px;
+  font-weight: bold;
+}
